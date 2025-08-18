@@ -35,3 +35,5 @@ Uygulama açıldığında, form aracılığıyla yeni öğrenci bilgilerini gire
 
 <img width="1918" height="819" alt="image" src="https://github.com/user-attachments/assets/e74253a4-7bb0-44de-a9e8-3031965e2629" />
 <img width="1919" height="808" alt="image" src="https://github.com/user-attachments/assets/92ab99b9-580b-46a2-b329-372bd7127321" />
+<img width="1289" height="593" alt="image" src="https://github.com/user-attachments/assets/fd0cb729-3ffb-4a1e-b4b8-c555bfebce40" />
+
