@@ -33,3 +33,5 @@ Uygulama açıldığında, form aracılığıyla yeni öğrenci bilgilerini gire
 - **Dersleri Yönetme:** Ders seçimi açılır menüsünden "Yeni Ders Ekle", "Düzenle" veya "Sil" seçeneklerini kullanın.
 - **Listeyi Filtreleme:** Arama çubuğunu ve "Sınıf Seç" veya "Ders Seç" filtrelerini kullanarak listeyi daraltabilirsiniz.
 
+<img width="1918" height="819" alt="image" src="https://github.com/user-attachments/assets/e74253a4-7bb0-44de-a9e8-3031965e2629" />
+<img width="1919" height="808" alt="image" src="https://github.com/user-attachments/assets/92ab99b9-580b-46a2-b329-372bd7127321" />
